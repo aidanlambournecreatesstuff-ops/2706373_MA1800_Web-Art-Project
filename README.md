@@ -1,5 +1,5 @@
 # Retina Woods
-https://aidanlambournecreatesstuff-ops.github.io/2706373_MA1800_Web-Art-Projet/
+https://aidanlambournecreatesstuff-ops.github.io/2706373_MA1800_Web-Art-Project/
 
 # Project Description
 Retina Woods is a web-based abstract artwork that aims to reflect the helplessness of losing yourself to the digital world. Scrambled URLs and titles and the horror aesthetic serves to make users feel confused and lost as they go deeper and deeper into the endless woods. The cyclical structure of the pages reflects how impossible it is to fully divorce yourself from the digital space. As no matter how much you run, sever, or delete, your data is a permanent ghost in the machine. 
