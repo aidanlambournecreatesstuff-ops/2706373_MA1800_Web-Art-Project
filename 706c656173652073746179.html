@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <!--Secret Page-->
+        <title>but you'll never leave</title>
+        <link rel="icon" type="image/x-icon" href="/images/retina-woods-favicon.ico">
+        <link rel="stylesheet" href="woods.css">
+
+        <!--Unique styling and animation-->
+        <style>
+            .secret {
+                 text-align: center;
+            }
+            p{
+                font-family:'Courier New', Courier, monospace;
+                color: red;
+                text-align: center;
+                font-size: 2rem;
+                animation: flicker 0.5s infinite;
+            }
+            @keyframes flicker {
+                0%  {color: red;}
+                100%  {color: black;}
+            }
+        </style>
+    </head>
+    <body>
+        <!--Audio-->
+        <audio autoplay loop>
+        <source src="audio/ha.wav" type="audio/wav">
+        </audio>
+
+        <!--Images-->
+        <div class="secret">
+        <img src="images/secret-1.jpg">
+        </div>
+
+        <!--Text-->
+        <a href="index.html"> <p>GET OUT</p> </a>
+
+    </body>
+</html>
